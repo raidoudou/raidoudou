@@ -1,64 +1,48 @@
 <div align="center">
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B1C,35:21104D,70:174A78,100:080B1C&text=RAIDOUDOU&fontColor=EAF2FF&fontSize=58&fontAlignY=40&desc=Exploring%20the%20digital%20universe&descAlignY=60&descSize=16&animation=twinkling"
-    width="100%"
-    alt="Animated cosmic banner"
-  />
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:080B1C,35:21104D,70:174A78,100:080B1C&text=RAIDOUDOU&fontColor=EAF2FF&fontSize=52&fontAlignY=38&desc=Raidtech%20%C2%B7%20France&descAlignY=60&descSize=15&animation=twinkling"
+  width="100%"
+  alt="RAIDOUDOU banner"
+/>
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1100&color=8FCBFF&center=true&vCenter=true&width=560&lines=Developer+%7C+Tech+enthusiast;Building+my+own+digital+universe;Powered+by+curiosity."
-    alt="Animated introduction"
-  />
+I build open-source tools for the things on my desk: a touchscreen, my games, my media server.<br/>
+Most of it lives under **[Raidtech](https://raidtech.xyz)**.
 
-  <br/>
-
-  <img src="https://komarev.com/ghpvc/?username=raidoudou&style=for-the-badge&color=263B68&label=VISITORS" alt="Profile visitors"/>
+<a href="https://raidtech.xyz"><img src="https://img.shields.io/badge/raidtech.xyz-182A4A?style=flat-square&logo=googlechrome&logoColor=9BCBFF" alt="raidtech.xyz"/></a>
+<a href="https://raidoudou.github.io/raidtech-edge/"><img src="https://img.shields.io/badge/Raidtech%20Edge-site-182A4A?style=flat-square&logo=github&logoColor=9BCBFF" alt="Raidtech Edge site"/></a>
 
 </div>
 
----
+## ✦ Raidtech Edge
+
+A free Windows app that turns the **CORSAIR XENEON EDGE** touchscreen into a control hub, with or without iCUE. Features come as installable "Edges".
+
+| Project | What it does |
+| --- | --- |
+| **[raidtech-edge](https://github.com/raidoudou/raidtech-edge)** | The hub app itself (TypeScript) |
+| **[edgecord](https://github.com/raidoudou/edgecord)** | Discord by touch: mute/deafen, voice channels, chat, DMs, soundboard |
+| **[edgestart](https://github.com/raidoudou/edgestart)** | Your Steam and Epic library with covers, playtime and a Play button |
+| **[raiderflare](https://github.com/raidoudou/raiderflare)** | ARC Raiders companion: raid stats, quick keys, emotes, map conditions |
+| **[raidtech-edge-modules](https://github.com/raidoudou/raidtech-edge-modules)** | The module store behind it |
+
+## ✧ Games
+
+- **[star-citizen-rpc](https://github.com/raidoudou/star-citizen-rpc)** · Discord Rich Presence for Star Citizen, read from `Game.log` and local telemetry (Rust)
+- **[raidtech-rpc](https://github.com/raidoudou/raidtech-rpc)** · Custom Discord Rich Presence (C++)
+
+## ✧ Self-hosting
+
+- **[ghost-hub](https://github.com/raidoudou/ghost-hub)** · Dashboard for self-hosted services, with web page hosting
+- **[raidtech-organizer](https://github.com/raidoudou/raidtech-organizer)** · Sorts downloads into Jellyfin libraries (movies, series, anime)
+- **[raidtech-jellyfin-css](https://github.com/raidoudou/raidtech-jellyfin-css)** · My Jellyfin theme
+
+## ✦ Stack
+
+<img src="https://skillicons.dev/icons?i=ts,js,rust,cpp,py,nodejs,html,css,docker,linux&theme=dark" alt="TypeScript, JavaScript, Rust, C++, Python, Node.js, HTML, CSS, Docker, Linux"/>
 
 <div align="center">
 
-  ### ✦ A little about me
-
-  I enjoy creating projects, exploring new technologies and building
-  connected services. Always learning, always experimenting.
-
-</div>
-
-## ✧ Current orbit
-
-<div align="center">
-
-  <a href="https://github.com/raidoudou">
-    <img src="https://img.shields.io/badge/RAIDTECH-My%20digital%20ecosystem-182A4A?style=for-the-badge&logo=github&logoColor=9BCBFF" alt="Raidtech"/>
-  </a>
-
-</div>
-
-- **Raidtech Hub** · Bringing my services together.
-- **Raidtech projects** · Building tools for my own digital universe.
-
-## ✦ Technologies
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=js,html,css,python,cs,dotnet,nodejs,docker,linux,git&theme=dark&perline=5" alt="Technologies"/>
-
-</div>
-
----
-
-<div align="center">
-
-  <sub>Somewhere between curiosity and the next big idea. ✦</sub>
-
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:080B1C,35:21104D,70:174A78,100:080B1C&animation=twinkling"
-    width="100%"
-    alt="Animated cosmic footer"
-  />
+<sub>Unofficial projects: not affiliated with Corsair, Discord, Embark Studios or Cloud Imperium Games.</sub>
 
 </div>
