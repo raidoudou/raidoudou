@@ -7,9 +7,8 @@
 />
 
 I build open-source tools for the things on my desk: a touchscreen, my games, my media server.<br/>
-Most of it lives under **[Raidtech](https://raidtech.xyz)**.
+Most of it lives under the **Raidtech** name.
 
-<a href="https://raidtech.xyz"><img src="https://img.shields.io/badge/raidtech.xyz-182A4A?style=flat-square&logo=googlechrome&logoColor=9BCBFF" alt="raidtech.xyz"/></a>
 <a href="https://raidoudou.github.io/raidtech-edge/"><img src="https://img.shields.io/badge/Raidtech%20Edge-site-182A4A?style=flat-square&logo=github&logoColor=9BCBFF" alt="Raidtech Edge site"/></a>
 
 </div>
