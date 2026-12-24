@@ -45,7 +45,7 @@ It keeps the last 30 seconds of your game in memory (you can change the length):
 | Edge | What it does |
 | --- | --- |
 | **[EdgeCord](https://github.com/raidoudou/edgecord)** | Discord by touch: mute/deafen, voice channels, chat, DMs, soundboard |
-| **[EdgeStart](https://github.com/raidoudou/edgestart)** | Your installed PC games (Steam, Epic, GOG, Xbox and more) with covers, playtime and a Play button |
+| **[EdgeStart](https://github.com/raidoudou/edgestart)** | Your installed PC games from 14 launchers (Steam, Epic, GOG, Xbox…) with covers, playtime and a Play button |
 | **[RaiderFlare](https://github.com/raidoudou/raiderflare)** | ARC Raiders companion: raid stats, quick keys, emotes, map conditions. Add-on: [FlareSync](https://github.com/raidoudou/raiderflare#add-on-flaresync), your ArcTracker account |
 | **[CockpitSwap](https://github.com/raidoudou/cockpitswap)** | Star Citizen: hands the screen to Spooner Systems, and back with a swipe |
 | **[DiverLink](https://github.com/raidoudou/diverlink)** | Helldivers 2's Galactic War: Major Order, contested planets, dispatches |
@@ -64,10 +64,14 @@ The module store lives in [raidtech-edge-modules](https://github.com/raidoudou/r
 
 <br/>
 
-- **[ghost-hub](https://github.com/raidoudou/ghost-hub)** · Dashboard for self-hosted services, with web page hosting
+- **[raidtech-hub](https://github.com/raidoudou/raidtech-hub)** · Dashboard for self-hosted services, based on Honey
+- **[ghost-hub](https://github.com/raidoudou/ghost-hub)** · Fork of Raidtech Hub with web page hosting and customization from the interface
+- **[raidtech-discord-bot](https://github.com/raidoudou/raidtech-discord-bot)** · Modular Discord bot for self-hosted services (Uptime Kuma, Seerr, Jellyfin)
+- **[raidtech-calendar](https://github.com/raidoudou/raidtech-calendar)** · Calendar of upcoming movies and episodes, from Seerr and Jellyfin
 - **[raidtech-organizer](https://github.com/raidoudou/raidtech-organizer)** · Sorts downloads into Jellyfin libraries (movies, series, anime)
 - **[raidtech-jellyfin-css](https://github.com/raidoudou/raidtech-jellyfin-css)** · My Jellyfin theme
-- **[raidtech-rpc](https://github.com/raidoudou/raidtech-rpc)** · Custom Discord Rich Presence
+- **[raidtech-rpc](https://github.com/raidoudou/raidtech-rpc)** · Server-side Discord Rich Presence for Jellyfin
+- **[raidtech-home-manager](https://github.com/raidoudou/raidtech-home-manager)** · Jellyfin plugin to manage users' home sections (early development)
 
 </details>
 
