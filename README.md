@@ -15,10 +15,11 @@ and a control hub for the CORSAIR XENEON EDGE touchscreen.
 
 **Your best moments, saved after they happen.** A lightweight game clip recorder for Windows.
 
-It keeps the last two minutes of your game in memory: press `Alt+F10` and they become an MP4. Encoding runs on your AMD GPU, nothing is injected into the game.
+It keeps the last 30 seconds of your game in memory (you can change the length): press `Alt+F10` and they become an MP4. Encoding runs on your graphics card, and nothing is injected into the game. Made on AMD; NVIDIA and Intel support is experimental.
 
 - Up to five separate audio tracks per clip (game, Discord, mic…)
 - A library sorted by game, a non-destructive editor, high-res screenshots
+- A recap of each evening, week, month or year of play, to share as an image, a video or a GIF
 - "Copy for Discord" that fits the upload limit, plus Fireshare, catbox and ShareX uploaders
 - A signed add-on store ([captuwured-addons](https://github.com/raidoudou/captuwured-addons))
 
@@ -28,7 +29,11 @@ It keeps the last two minutes of your game in memory: press `Alt+F10` and they b
 
 ## 🚀 [Star Citizen RPC](https://github.com/raidoudou/star-citizen-rpc)
 
-**Discord Rich Presence for Star Citizen.** Shows what you're doing in the 'verse on your Discord profile, read from `Game.log` and local game telemetry.
+**Discord Rich Presence for Star Citizen.** Shows what you're doing in the 'verse on your Discord profile, read from `Game.log` and local game telemetry. It does not read game memory or inject anything.
+
+- Where you are, your ship and your post aboard, quantum travel with a countdown, mining, salvage, combat, contracts
+- Privacy profiles, including a Discreet one against stream sniping
+- A live preview of the card, a recap of your last session, light and dark themes
 
 <a href="https://github.com/raidoudou/star-citizen-rpc/releases/latest"><img src="https://img.shields.io/github/v/release/raidoudou/star-citizen-rpc?label=download&style=flat-square&color=4A8FD9" alt="Download Star Citizen RPC"/></a>
 <img src="https://img.shields.io/badge/Rust-182A4A?style=flat-square&logo=rust&logoColor=9BCBFF" alt="Rust"/>
@@ -40,8 +45,11 @@ It keeps the last two minutes of your game in memory: press `Alt+F10` and they b
 | Edge | What it does |
 | --- | --- |
 | **[EdgeCord](https://github.com/raidoudou/edgecord)** | Discord by touch: mute/deafen, voice channels, chat, DMs, soundboard |
-| **[EdgeStart](https://github.com/raidoudou/edgestart)** | Your Steam and Epic games with covers, playtime and a Play button |
-| **[RaiderFlare](https://github.com/raidoudou/raiderflare)** | ARC Raiders companion: raid stats, quick keys, emotes, map conditions |
+| **[EdgeStart](https://github.com/raidoudou/edgestart)** | Your installed PC games (Steam, Epic, GOG, Xbox and more) with covers, playtime and a Play button |
+| **[RaiderFlare](https://github.com/raidoudou/raiderflare)** | ARC Raiders companion: raid stats, quick keys, emotes, map conditions. Add-on: [FlareSync](https://github.com/raidoudou/raiderflare#add-on-flaresync), your ArcTracker account |
+| **[CockpitSwap](https://github.com/raidoudou/cockpitswap)** | Star Citizen: hands the screen to Spooner Systems, and back with a swipe |
+| **[DiverLink](https://github.com/raidoudou/diverlink)** | Helldivers 2's Galactic War: Major Order, contested planets, dispatches |
+| **[EdgeFin](https://github.com/raidoudou/edgefin)** | Your Jellyfin library, player and remote. Add-on: [MPV Shim](https://github.com/raidoudou/edgefin#add-on-mpv-shim), to drive Jellyfin MPV Shim on the PC |
 
 The module store lives in [raidtech-edge-modules](https://github.com/raidoudou/raidtech-edge-modules).
 
@@ -69,6 +77,6 @@ The module store lives in [raidtech-edge-modules](https://github.com/raidoudou/r
 
 <br/><br/>
 
-<sub>Unofficial projects: not affiliated with Corsair, Discord, Embark Studios or Cloud Imperium Games.</sub>
+<sub>Unofficial projects: not affiliated with Corsair, Discord, Embark Studios, ArcTracker, Cloud Imperium Games, Spooner Systems, Arrowhead Game Studios, Sony Interactive Entertainment, the Jellyfin project, mpv or the game stores.</sub>
 
 </div>
